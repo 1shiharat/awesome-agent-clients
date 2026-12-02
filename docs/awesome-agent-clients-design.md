@@ -483,6 +483,42 @@ Rules unchanged. Activity window: default-branch commits since 2026-08-27.
 - **Submissions**: MyAgents (#32) added. Held under the star bar or not yet public: lucid (#31), herdr-insights (#33; a usage view in a Pi-extension monorepo), Excellent for Mac (#34; closed, unverified), agy-remote-wecom (#35), and the earlier holds.
 - **Not covered**: Reddit (refuses access). X and Product Hunt only in part. 42 web candidates without a repository were not verified.
 
+## 2026-12-02 refresh — one-week delta
+
+Rules unchanged. Activity window: default-branch commits since 2026-09-03.
+
+- **Removed, repo gone (404)**: Poracode (its site still links the missing repo), claude-lane-stack.
+- **Removed, no default-branch commit in 90 days, <2,000★**: babysitter (1,948★), CCLens, PocketShell, DSH Remote Web Gateway, Claude Trace Replay, DeepSeek Harness Studio, VibeAround.
+- **Moved to Archived**: lark-channel-bridge (2,880★, last commit 2026-08-31).
+- **Removed, past the new-tool window and still under 100★**: Farcaster (70), Herdr World (95), Telegram Agents for Herdr (98). All three were added in November under the new-and-active exception, and that exception has now expired for them.
+- **Kept although its repo is inactive**: Vibe Island. Its repo holds only issues; the product itself shipped v1.0.57 on 2026-11-27, so its ⚠️ was removed.
+- **Renamed**:
+  - Whale Isle → Wisle, ADE → DAEX, pi-web-ui → keel.
+  - Repo moves only: Friday, Imbo, Codex Remote Bridge.
+  - pi Desktop is now shown as "pi Desktop (justhil)", because its name clashed with Pi Desktop.
+- **Updated**: Cursor Agents Window → Grok Build Agents Window. Cursor became the Grok Build desktop app on 2026-11-30, per grok.com's own post.
+- **⚠️ newly flagged**: 49 Agents IDE, Oh My Subagents, Claude Code for Visual Studio, IM.codes, SafeClaw, Zedra, claude-replay, Poirot, Codex Local Session Manager.
+- **Discovery**:
+  - GitHub: 91 queries, split by star range, none truncated. Only repos created since 2026-11-18 were searched; older repos were swept on 2026-11-25. This gave 384 repos, of which 197 met the bar. I read all 197 descriptions myself and picked 26 for a README check. The rest were mostly skill packs, apps unrelated to agents, and spam such as "executor"/"machine-id reset" downloads.
+  - Web: Show HN (all 1,176 posts in the window), diffs of the awesome lists, Product Hunt and TLDR gave 44 candidates. 3 met the bar.
+- **Added 7**: PopAgent, swarmy, VM Bridge, Superharness, MoPilot, Infinitary, Seira.
+- **Edge, not listed**: firecrawl/yoji, w01fb0ss/PiBot, stefanoginella/herdr-powertools, plannotator/talkto, nokzon/touchbar-claude, kn0sti/agora-mesh, tarqmamdouh/agent-theater, theexperiencecompany/inflight, aishadiaodeqishui/agy-monitor, svaraborut/work3, pdparchitect/noodle.
+- **Rejected**:
+  - sherwinvishesh/clara: Suspicious: ~130 of 151 forks within five hours on 12-01 from zero-follower accounts that also fork yggdrasil.
+  - Motaghi/yggdrasil: Suspicious: all 13 forks from near-zero-follower accounts in the same fork network as clara; no outside issues.
+  - renjiegod/godbot: DSH Web plugin installed with dsh plugin add; runs inside the DeepSeek Harness host.
+  - Peteroooooooo/remote-control: Windows remote-desktop tool; its AI part is a skill letting Claude Code/Codex run commands on other PCs.
+  - sarthakguptadev/AppuBot: General computer-use assistant (Grok Bot alternative) for apps and marketing tasks, not a coding-agent client.
+  - Aenvo/MuseLink: Remote file and command connector for the Muse assistant; does not run or manage coding agents.
+  - Sun-0102/AgentCrew: Suspicious: all 23 forks from zero-follower throwaway accounts within five hours; no issues, 0 watchers, one-repo owner.
+  - wangbingnan136/agy-max: Antigravity client enhancement plugin derived from WhiteBr1ck/agy-powertools; adds account switcher and proxy; not a client.
+  - clara, yggdrasil and AgentCrew were rejected for fork patterns that look bought (many forks within hours, from new zero-follower accounts). This is a caution based on fork timing, not a finding; star histories were not available.
+- **Submissions held**:
+  - OpenAutark (#38): 44★, under the 50★ floor for new tools.
+  - Mobile SSH (#39): closed source, with no usage signal yet.
+  - Earlier holds are unchanged.
+- **Not covered**: Reddit. Product Hunt daily boards. Web finds without a repo (Pippin, Dash, Thrupage, ExCode, Sully).
+
 ## Out of scope (recorded for reviewers)
 
 Goose, Hermes Desktop/Agent, OpenClaw (general assistants/agents); FleetQ (general DAG
