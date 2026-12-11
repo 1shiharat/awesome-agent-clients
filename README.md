@@ -188,6 +188,7 @@ Native or Electron apps that run on the desktop, most with mobile/web companions
 - [JetBrains Air](https://www.jetbrains.com/air/) 🔒 — JetBrains' agentic development environment that runs Claude Agent, Codex, Gemini CLI, Junie, and other ACP agents side by side, each task isolated locally, in a worktree, in Docker, or in the cloud; also built into JetBrains IDEs from 2026.3. `closed-source` `mac/IDE/Web/CLI` `ACP` `MCP` `6+ agents`
 - [Zenflow](https://zencoder.ai/zenflow) 🔒 — Zencoder's desktop app for spec-driven workflows that run Claude Code, Codex, Gemini, or Zencoder's agent in isolated worktrees, with one vendor's agent reviewing another's output. `closed-source` `Desktop` `MCP` `Claude Code/Codex/Gemini/Zencoder`
 - [BAND for Developers](https://band.ai/use-cases/band-desktop) 🔒 — Free desktop app and CLI where local and managed coding agents share rooms and context, hand off work, and show ownership, blockers, questions, approvals and per-agent cost. `closed-source` `mac/Win/Linux/CLI` `Claude Code/Codex/Copilot/OpenCode`
+- [Octuo](https://www.tutuo.ai/en/octuo/) 🔒 — Native Mac coordinator for long tasks: state a goal, it prepares work and hands parts to Claude Code, Codex, MCP tools, browser and files, then follows up. Canvas views, editable memory graph, encrypted Secrets Vault, iPhone companion. `closed-source` `mac/iOS` `MCP` `Claude Code/Codex`
 
 ## Terminal & CLI orchestrators
 
