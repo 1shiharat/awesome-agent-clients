@@ -537,6 +537,132 @@ At the owner's request, the bar was raised from about 100★ to 200★, and the 
 - **Also updated**: CC Pocket was renamed Sozoro (repo `K9i-0/sozoro`, site sozoro.k9i.app). The README now says it covers Antigravity and Mac as well.
 - **Text updated**: the legend and Contributing section of both READMEs, and CONTRIBUTING.md.
 
+## 2026-12-13 refresh — first pass under the 200★ bar
+
+Rules: 200★ or more, no new-tool exception (set 2026-12-02), commits on the default branch since 2026-09-14, ⚠️ for 1–3 commits in that window.
+
+- **Removed**:
+  - Claude Code Trace: the repo and its owner's public repos are gone (404).
+  - No commits in 90 days, under 2,000★: JARVIS (1,072), Solo Agent (608), Zedra (282), tgterm (226), zoetrope (1,242).
+  - Fell under 200★: multi-agents (198).
+- **Renamed**: Ovis (`devswha/ovis` → `ovis-sh/ovis`); AntiGem (`Santoshkurmi/antigem` → `antigem/antigem`, site now antigem.github.io).
+- **⚠️**:
+  - Newly flagged: Tutti, Flare, Lanes, tmux-agent-status, pi.nvim, Agent Kanban, Porta.
+  - Cleared: 49 Agents IDE, My Virtual Office, Nexting.
+- **Updated from vendor pages, 2026-12-13**:
+  - AgentsRoom: its site lists 27 agent CLIs.
+  - Tembo: Antigravity runtime, per its changelog of 2026-12-11.
+  - Niteshift: now lists Antigravity and Muse Code.
+  - Replicas: now lists Gemini and Muse Code.
+- **JetBrains Air**: a changelog says "JetBrains Air is also renamed to Air Teams" (2026-11-08). The sentence sits inside an admin-console item, and the product page is still titled "JetBrains Air", so the entry was not renamed.
+- **Discovery**:
+  - GitHub: the same 91 keyword and topic queries as before, now limited to repos with 200★ or more pushed since 2026-09-14, with no limit on creation date. Each query was split by star range, and none was truncated. This gave 6,608 repos; 6,032 had not been named anywhere in this document or in any earlier README.
+    1. A keep-only keyword filter (an agent term plus a client term, minus skill, prompt, proxy and usage words) left 1,424. A sample of 40 of the dropped repos had no client among them.
+    2. Agents read all 1,424 descriptions. 63 were marked core and 135 maybe.
+    3. Inactive, already listed and under-200★ items were dropped. That left 108, plus 3 web finds and 7 tools removed earlier that are back over the bar.
+    4. Verify agents read the README of each of these 118. Long READMEs were read in part, and nothing was installed.
+  - Web: Show HN from 2026-12-01 to 12-13 (2,163 posts), diffs of four awesome lists, Product Hunt and vendor changelogs.
+- **Back on the list (7)**, each over 200★ again: myco, Rove, PiChamber, Clarc, Anneal, OpenCode Mobile (Eslamasabry), lazyagent. Clarc had been removed on 2026-11-21 for inactivity and is active again.
+- **Added 30**:
+  - Session viewers (5): Wake, pixtuoid, QuotaView, Pi Session Manager, agit.
+  - Desktop (12): Hive (morapelker), Agent Workspace, MacCode, Orbital, Octopus, NeverWrite, Diffity, no_human, Kivio, PR Cockpit, Agent Hub, Morph Code.
+  - Terminal (3): Muxy, AgentFlow (agentenv), Attyx.
+  - Mobile (4): CodexBridge (Gan-Xing), Multigravity, Clawket, Clauntty.
+  - Web (5): Agentboard, AIF Handoff, WebCode, Kenn Forge, Ouroboros.
+  - Cloud (1): SuperPlane.
+- **Edge, not listed**:
+  - ZgDaniel/cc-web: README declares 1.x maintenance mode, points users to successor cc-web-dock (0★); repo has no LICENSE file.
+  - sirmalloc/ccstatusline: Claude Code statusline script only; no session control or multi-agent management.
+  - agentverse-os/AgentVerse-OS: Broader platform: single-server personal cloud OS with 978-app store; alpha, single-user; agents are one app.
+  - TangGee/aiopsterm: Broader ops platform (SSH/bastion, Kubernetes, DB AI); agent session inbox is one feature. 347★ but 2 forks, 0 watchers.
+  - click6067-ship-it/token-tv: Hardware desk-clock pixel pets reacting to Claude Code/Codex and usage limits; no way to act on sessions.
+  - mitaku/andon: README: personal project, unstable, no support, PRs not accepted; Claude Code workers in Docker cell. All issues by owner.
+  - nowledge-co/con-terminal: Terminal emulator with its own built-in AI harness first; coding-agent orchestration via skill and con-cli.
+  - entireio/cli: Broader platform: CLI for Entire Git forge (hosting, Trails); session capture is memory/checkpoint feature, not agent control.
+  - OpenPetsHQ/openpets: Desktop pet platform; agents only trigger reactions/speech via MCP; cannot approve, reply, or jump to sessions.
+  - mainplane-ai/mainplane: Own agent harness first (README: 'comes with its own agent harness'), using Claude/ChatGPT plans; bots across machines.
+  - moritzwilksch/diffle: Diff review tool first; agents read/reply to comments via CLI skill; does not run or watch sessions.
+  - professorpalmer/Puppetmaster: Durable job runtime agents call over MCP, compared to LangGraph/CrewAI; includes model routing and budgets.
+  - CodeAlta/CodeAlta: Own agent harness first (benchmarked vs Claude Code); external Claude Code/Codex/ACP agents are add-ons.
+  - plannotator/plannotator-tui: Markdown/diff annotation TUI sending feedback to agents; overlaps listed Plannotator and herdr-annotate (which wraps it).
+  - codersauce/red: Vim-style text editor first; Codex/Claude Code agent pane is one feature.
+  - AFangTeam/TriBody-Agents: Mostly quota/activity cockpit plus routing rules inside Antigravity; 211★, 0 watchers, one outside issue.
+  - i365dev/free4chat: Self-declared personal testbed; 2021 voice-chat repo repurposed into temporary rooms where agents join via MCP/runtime.
+  - athasdev/athas: Code editor first (site: 'code editor with AI agents'); own Athas Agent plus 8 ACP agents in AI panel.
+  - ai-maker-lab/HachimoDock: ESP32 hardware desk pet plus client; follows agent state, voice drafts only, no approvals; non-commercial licence.
+  - Autumn1337/better-statusline: Claude Code status line plugin (context, limits, spend rings, music card); no session control.
+  - earayu/Mingle: Chat-app bot persona (general companion) powered by coding-agent CLIs; self-declared early development.
+  - ersinkoc/phonebox: Broad Android desk-panel platform (163 widgets); agent sessions and permission answers are one feature.
+  - flyl1u/fly-island: General Windows Dynamic Island (chat, music, todos); agent session tracking and approvals are one feature.
+  - cafeTechne/antigravity-link-extension: Extension installed inside the Antigravity IDE (plugin inside one agent) serving a phone mirror; 2 commits in 90 days.
+  - unstablebuild/rune: General GPU IDE/terminal multiplexer with its own built-in agent; external agents only as terminals.
+  - Parcha-ai/agentrun: General agent operations platform (learning, durable runs) atop harnesses; not a coding-workflow client.
+  - umputun/revdiff: General git/hg/jj diff TUI usable without agents; agent loop only via Claude Code/Codex/pi plugins (cf. Plannotator).
+  - Abilityai/trinity: Company-operations agent platform running business agents on Claude Code/Codex/Gemini; broader platform.
+  - iffiX/neutrino: Broad one-click app deployment panel (chatbots, local models, editors) with remote access; agents one category.
+  - CronusL-1141/AI-company: MCP/hooks coordination layer inside Claude Code/Codex with dashboard; does not run agents itself.
+  - ucsandman/DashClaw: Policy/approval governance layer for agents incl. OpenClaw/Hermes via hooks; not a session client.
+  - R44VC0RP/sidetone: Generic webhook-to-iPhone notification service (Hark); agent approvals are one use.
+  - 3241288994/AImanager: Skill/MCP layer invoked inside an existing agent plus account/quota manager; no standalone client.
+  - AThevon/TokenEater: Primarily a Claude/Codex usage-limit monitor; Agent Watchers overlay (jump to session) is secondary.
+  - OpenAgentsInc/openagents: Own embedded coding-agent engine and protocols (Nostr, Bitcoin); 19,757 commits in 90 days.
+  - steerlabs/opensteer: Computer-use platform giving agents your browser, desktop apps and phones; coding agents are one use. Builds on T3 Code.
+  - anomalyco/opencode-rune: First-party OpenCode desktop client from OpenCode's own maker; belongs with first-party agent apps in Related.
+  - lokicorvus/crosspet: Desktop pet mirroring agent state and quotas; README shows no approving, replying or jumping to sessions.
+  - dr-jun/claude-statusline: Claude Code statusline script and Claude Code mod showing usage; does not run or control sessions.
+  - m1ckc3s/claude-status-bar: Claude Code-only menu-bar status; no approve or reply, per-session focus still 'in progress'. 3 commits in 90 days.
+  - ntd4996/agentpet: Desktop pet and menu-bar monitor; README shows state and tokens but no approving, replying or jumping to sessions.
+  - spec-kitty/spec-kitty: Spec-driven workflow state and slash commands; running agents is left to a separate spec-kitty-orchestrator package.
+  - jamro/tiny-engineer: Physical desk robot that mirrors agent activity; decoration, no control of sessions.
+  - catlog22/maestro-flow: Slash-command workflow framework run inside a host CLI (Claude Code by default); no LICENSE file despite MIT badge.
+  - zickrian/isle: General notch widget (music, calendar, assistant); Claude Code/Codex permission prompts are one minor feature.
+  - JinJieBeWater/herdr-t3: Layout and mods for Herdr App; a plugin inside another client rather than a standalone tool.
+  - chuspeeism/dashi-taskboard: Codex-only issue board: Codex works it through a bundled skill; UI injected into the official Codex app via CDP.
+  - keli-wen/cospan: Delegation CLI used as plugins/MCP inside host agents; its sidebar exists only inside Antigravity and DeepSeek Harness.
+  - psinetron/opencode-visualiser: OpenCode plugin animating agents as pixel-office characters; decoration only, no approve, reply or jump.
+  - ZekerTop/ai-cli-complete-notify: Completion and confirmation notifications across channels; cannot approve, reply or jump to sessions.
+  - Gentleman-Programming/gentle-shell-gpui: Vendor's own desktop for its own agent (Gentle Shell); treated like opencode-rune.
+  - rainnoon/oc-claw: Desktop pet showing agent activity and chat history; no approve, reply or jump; OpenClaw-centred; recent commits are version bumps.
+  - TixXin/Fuyu: General desktop island (todos, music, messages, clipboard); agent status and approvals are one of eleven features.
+  - FerroxLabs/wayland: Own agent (Fuigo, a Grok Build fork) and general cowork platform first; app partly derived from AionUi.
+  - ShawnPana/smux: tmux config plus a pane-bridge CLI and skill; no agent management; last commit 2026-10-05.
+  - ctxrs/ctx: Context-engineering CLI: history search, blame, code graph and output trimming for agents; not a client or viewer UI.
+  - ihou/DiffCode: Git diff and commit app with a plain built-in terminal; no agent-specific integration.
+  - mattabate/life-distributable: Personal-assistant swarm of Claude Code sessions for life goals, not coding; README offers addenda for starring.
+  - automagik-si/genie: Mainly an 18-skill workflow pack run inside Claude Code or Codex; CLI dispatch and board are secondary.
+  - 0xNyk/lacp: Policy, evidence and memory wrapper around agent CLIs, not a client UI; one commit in 90 days.
+  - bubugx/lumo: Held: repo five days old, owner one month old with 0 followers, 237★, 0 watchers; broad workbench.
+  - Makson179/Bello: Held: about 50 forks 11-09..11-25, sampled mostly from zero-follower accounts (caution, not a finding).
+- **Rejected**:
+  - dstrml/wu: Fork of Zed editor (README: 'Wu is a fork of Zed'); agents are built-in editor features.
+  - DimoADE/Dimo: Fork of Vibe Kanban (BloopAI/vibe-kanban): first commit README 'VibeUltra, 基于 vibe-kanban fork'; current README omits it.
+  - wecode-ai/Wegent: General AI workspace (assistants, inbox, documents); desktop is a DSH-hosted app with own Codex executor.
+  - IvenKooLab/desktop-pet: Decorative desktop pet, also a DSH plugin; 300★ with 0 forks, 0 watchers, 0 issues looks inflated.
+  - localixai/localix-code: Inflated: stars inherited from rsaryev/talk-codebase (2023 project); history rewritten, one contributor, low downloads.
+  - antigem/antigem: Already listed as AntiGem in Mobile & remote-control clients.
+  - phoiex/AAAAGENT: General Live2D chat companion with own models and memory; coding agents only a work backend.
+  - sno-ai/sno-station: Suspicious: sampled forks from near-zero-follower accounts nearly all created March-April 2026, patterned names, some deleted.
+  - allswebtech/hoprig: Suspicious: 41 of 70 forks within three minutes on 2026-12-01, mostly near-zero-follower accounts; single contributor.
+  - XixianWasTaken/padpilot: Suspicious: exactly 200 stars with zero forks, watchers, issues or outside contributors; owner's other repos near zero.
+  - hi-harness/hi-harness: Turns Codex/Pi/OpenClaw into a proactive personal assistant (Feishu, Gmail follow-ups); not a coding-agent client.
+  - phil65/agentpool: Generic YAML agent framework (PydanticAI) and ACP/AG-UI protocol bridge; no client of its own.
+  - nishimoto265/Claude-Code-Communication: No real product: self-described demo of tmux scripts and role prompts; untouched since June 2025 except README.
+  - AllWorldIT/omp-pilot: Suspicious: 241 stars in two weeks; 11 of 12 forks within 93 minutes from new near-zero-follower accounts.
+  - Johnson-Durui/ApexCluster: Suspicious: 15 forks from zero-follower generated-name accounts, 0 watchers, no issues, 336★ in three weeks.
+  - ovis-sh/ovis: Already listed as Ovis (Mobile section, same repo); duplicate, not a new entry.
+  - agentgeex/agentgeex_core: OpenClaw-first control plane (Claude Code secondary); six forks from zero-follower accounts within two days.
+  - agentlas-ai/Agentlas-OS: Agent-package builder and hub run as skills inside Claude Code/Codex hosts; not a coding-agent client.
+  - goat-si/goat: Self-declared fork of T3 Code (listed); GOAT 2 rewrite still lifts T3 Code modules and is nightly-only.
+- **Star and fork caution**: stargazer lists returned 404 for every repo, so suspicion rests on fork timing, fork accounts, watchers and outside issue authors. Treat it as a caution, not a finding. On that basis, sno-station, hoprig, omp-pilot, padpilot, ApexCluster and agentgeex were rejected, and Bello is held.
+- **Submissions**: none meets the bar yet.
+  - Octuo (#43) and Tunnet (#41): closed source, with no traction signal yet.
+  - OpenAutark (#38): 57★.
+  - herdr-insights (#33): 107★.
+  - Anywhere (#29): 41★.
+  - Sillage (#10): 79★.
+  - Earlier holds are unchanged.
+- **Not covered**: Reddit, X, Product Hunt daily boards.
+
 ## Out of scope (recorded for reviewers)
 
 Goose, Hermes Desktop/Agent, OpenClaw (general assistants/agents); FleetQ (general DAG
