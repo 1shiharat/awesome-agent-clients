@@ -663,6 +663,26 @@ Rules: 200★ or more, no new-tool exception (set 2026-12-02), commits on the de
   - Earlier holds are unchanged.
 - **Not covered**: Reddit, X, Product Hunt daily boards.
 
+## 2026-12-16 refresh — three-day delta
+
+Rules unchanged: 200★, commits on the default branch since 2026-09-17, ⚠️ for 1–3 commits in that window.
+
+- **Removed**:
+  - No commits in 90 days, under 2,000★: Nezha (1,901).
+  - Under 200★: pitupitu (198) and vibepanel. vibepanel was listed above the bar and now shows 70★, so its count fell sharply. The cause was not checked.
+- **Moved to Archived**: abtop (3,915★, last commit 2026-09-14).
+- **Renamed**: OpenBot (`nightly-labs/openbot` → `openbot-hub/openbot`).
+- **⚠️ newly flagged**: Pullboard, Ivy-Tendril.
+- **Back on the list**: ReevesAgents, 239★. It was removed on 2026-12-02 under the 200★ bar. Its repo moved to `EschatiaLabs/reevesagents`, and it now runs 26 CLIs.
+- **Discovery**:
+  - GitHub: the same 91 queries (200★ or more, pushed since 2026-09-17) gave 6,670 repos, none truncated. 149 were new since the 2026-12-13 harvest and not named before. All were read by hand; only Matter and Lockpaw were clients.
+  - Show HN 2026-12-13 to 12-16 (554 posts): the client-like posts were DevBeacon, PiRC, Unc, Myrel, Cubicle (ShakedBraimok), Namo, Nodmate and Tandem. All are under 200★ or have no repo.
+- **Held**:
+  - Matter (`current/matter`, 215★): a desktop, browser and phone workspace for 10+ agent CLIs and ACP agents. The repo was created on 2026-12-15 and has 1 fork and 0 watchers. This is a caution about adoption signals, not a finding; check again next pass.
+- **Edge**: Lockpaw (`sorkila/lockpaw`, 201★). It covers the Mac screen while agents run and glows when one needs you, but it doesn't show or act on sessions.
+- **Out**: gravitybox (an Antigravity quota and cost monitor) and ChannelTerm (shared terminals for serial and hardware debugging).
+- **Submissions**: no change; none meets the bar.
+
 ## Out of scope (recorded for reviewers)
 
 Goose, Hermes Desktop/Agent, OpenClaw (general assistants/agents); FleetQ (general DAG
