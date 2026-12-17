@@ -683,6 +683,36 @@ Rules unchanged: 200★, commits on the default branch since 2026-09-17, ⚠️ 
 - **Out**: gravitybox (an Antigravity quota and cost monitor) and ChannelTerm (shared terminals for serial and hardware debugging).
 - **Submissions**: no change; none meets the bar.
 
+## 2026-12-18 — submissions processed, two-day delta
+
+At the owner's request, every open PR and issue was resolved. Each got a comment giving the reason, and none was left open.
+
+- **Closed under the 200★ bar**: OpenAutark (#38, 59★), herdr-insights (#33, 109★ for the toolkit repo), lucid (#31, 2★), Anywhere (#29, 45★), PinkCollab (#14, 20★), Superagent (#11, 40★), Sillage (#10, 82★), Kronos (#7, 4★), Conduit Bridge (#18, 0★).
+- **Closed, closed source with no verifiable traction yet**:
+  - Octuo (#43): in public beta, with one independent article.
+  - Tunnet (#41), Mobile SSH (#39), Asyncly (#46), Excellent (#34): no independent coverage or usage signal.
+  - Velion (#26): closed beta. Mons (#23): TestFlight beta.
+- **Closed as out of scope**:
+  - Kortix CompanyOS (#19): runs its own agents.
+  - Layerbase Workspaces (#13): hosted servers with no client features.
+  - Geonode MCP Server (#37): an MCP server, not a client.
+- **Closed as done**: MyAgents (#32), listed since 2026-11-25.
+- **Answered**: #47 asked what a closed-source tool needs. Cosyra stays on hold: its 4,000 installs are self-reported, the App Store shows too few ratings for a summary, and no independent coverage was found.
+- **Closed-source rule written into CONTRIBUTING.md**: a tool needs a traction signal that can be checked independently: coverage by an independent outlet, a well-known vendor, or public usage figures the store actually displays. Self-reported numbers alone don't qualify, and beta or invite-only products wait for general availability. This is the bar the existing closed-source entries already meet.
+- **Earlier closures**: PR #16 (OpenCode Android, 72★) and #27 (Muxflow, 130★) stay closed. Both are under the bar.
+- **Audit** (commits since 2026-09-19):
+  - Removed for no commits in 90 days: Claude Code Chat (1,087★).
+  - Removed for falling to 199★: lazyagent.
+  - ⚠️ cleared: IM.codes.
+- **Back on the list**: Workbench (`proactive-agent/workbench`, 205★). It was removed on 2026-12-02 under the bar.
+- **Discovery**:
+  - The 2026-12-16 harvest list was lost with the scratch directory. This pass therefore ran the 91 queries only on repos created since 2026-11-15 with 200★ or more. Older repos that crossed 200★ in the two days since 12-16 may have been missed. Formerly listed tools were re-checked in full.
+  - That gave 268 hits, 251 of them unnamed before. All were read by hand.
+  - Show HN 2026-12-16 to 12-18 (322 posts): the client-like posts were Remyral, Perch, Varys, PolyAct, Takt, Dockazor and Karea. All are under 200★ or have no repo.
+- **Rejected**: Matter (`current/matter`, now 319★). Of the first 27 forks, 26 came from zero-follower accounts, mostly created recently and mostly within an hour on 2026-12-16. Its issues are all from the owner or bots. This is a caution based on fork patterns, not a finding.
+- **Held**: Sharkode (`challmy/Sharkode`, 276★). It lets a phone take over Codex or Cursor sessions on a desktop, but the repo was created on 2026-12-17, has 0 watchers and a non-commercial licence. Check again next pass.
+- **Out**: KuKu Remote (a general remote desktop) and Skydive-style computer-use agents (freefall, opensky, DeskDive, icode-dive, localdive, open-skydive).
+
 ## Out of scope (recorded for reviewers)
 
 Goose, Hermes Desktop/Agent, OpenClaw (general assistants/agents); FleetQ (general DAG
