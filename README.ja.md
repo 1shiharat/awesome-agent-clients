@@ -1,5 +1,6 @@
 # Awesome Agent Clients [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+'- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local hygiene CLI and MCP server for coding agents: secret scanning, forbidden-pattern gates, lint/test checks, and destructive-command interception.'
 [English](README.md) | **日本語**
 
 > Claude Code、OpenAI Codex、Gemini CLI、OpenCode、Aider、Cursor CLI といったコーディングエージェントを**動かし、束ね、オーケストレーションする**ためのクライアント／オーケストレーターを集めました。デスクトップ、ターミナル、モバイル、Web、IDE と、動く場所はさまざまです。
